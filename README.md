@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="COLOCA_AQUI_O_LINK_DO_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="30" title="LinkedIn"></a>&nbsp;
-  <a href="mailto:COLOCA_AQUI_O_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="30" title="Email"></a>
+  <a href="https://www.linkedin.com/in/beatriz-sa-amorim/"><img src="https://skillicons.dev/icons?i=linkedin" width="30" title="LinkedIn"></a>&nbsp;
+  <a href="mailto:beatrizamorim0703@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="30" title="Email"></a>
 </p>
 
 ---
